@@ -1,9 +1,9 @@
+# 과정
 1.6.5.2 데이터 로드
 
 ![스크린샷(20)](https://user-images.githubusercontent.com/112931848/191064845-3b909dee-e1f1-4b4c-a4b5-256013102723.png)
 
 library(sf)
-# change this to your file path!!!
 shape <- st_read("C:/Users/Andy/OneDrive - University College London/Teaching/CASA0005/2020_2021/CASA0005repo/prac1_data/statistical-gis-boundaries-london/ESRI/London_Borough_Excluding_MHW.shp")
 
 shape <- st_read("London_Borough_Excluding_MHW.shp")
@@ -36,11 +36,10 @@ shape%>%
 
 library(tmap)
 tmap_mode("plot")
-# change the fill to your column name if different
 shape %>%
   qtm(.,fill = "2011_12")
 
-Assignment#03
+# Assignment#03 결과물
 
 ![스크린샷(27)](https://user-images.githubusercontent.com/112931848/191066009-9f8f5850-fefe-4384-94a5-8dbc21600863.png)
 
